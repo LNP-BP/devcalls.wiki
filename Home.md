@@ -16,6 +16,8 @@ Backlog (WIPs to cover on the future calls once the topic is ready):
 - Storm basics: simple prepaid data storage over LN (community, core devs)
 - DEX protocol design (core devs)
 - RGB/DLC/LN integration (core devs)
-- Presenting Citadel web developer kit for RGB+LN+Taproot integration (community)
+- Presenting Citadel web developer kit for RGB+LN+Taproot integration (community, demo by Pandora Core)
 - Taproot in rust-bitcoin, RGB & LN (core devs)
 - RGB technical internals parts IV-IX (core devs)
+
+If you develop software using RGB or other LNP/BP technology and have something to discuss or present (do a demo of it) - please contact @dr_ukolova in Telegram in @rgbtelegram group and we will add you to the agenda
