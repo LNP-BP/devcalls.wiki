@@ -4,11 +4,11 @@
 
 Date   | Call type | Topic
 -----: | --------- | -------------
-31 Mar | Community | Demos: secondary issuance of RGB20 assets; burning. NFT (RGB21) and identity (RGB22, 24) basics
 7 Apr  | Core dev  | Changes to RGB LN. Bifrost protocol design. Issuer meta-info management
 14 Apr | Community | LN & Bifrost workflows demo. LN Q&A session
 
 Backlog (WIPs to cover on the future calls once the topic is ready):
+- Demos: secondary issuance of RGB20 assets; burning. NFT (RGB21) and identity (RGB22, 24) basics
 - Progress on Internet2 protocol design and software stack (community)
 - LNP/BP Association: projects overview, roadmaps, membership, funding (community)
 - Storm basics: simple prepaid data storage over LN (community, core devs)
@@ -28,6 +28,7 @@ If you develop software using RGB or other LNP/BP technology and have something 
 Date   | Topic                                                                                                                | Materials 
 -----: | -------------------------------------------------------------------------------------------------------------------- | --------  
 2021   |
+31 Mar | 1. RGB v.1 and RGB v.2 overview <br> 2. Development updates: <br> - Completing the development of disclosures <br> - Use cases for burn & replacement procedure <br >- NFT progress <br> - Subschema for simplified RGB20 asset without replacement procedure <br> - Data containers API <br> - RGB20 secondary issuance <br> - Improving and extending general API to work with state transitions etc <br> <br> 3. Virtualisation of RGB validation rules: <br> - What is RGB client-side validation? <br> - Schema & scripting <br> - Introduction of AluVM and Contractum language          | [Audio](https://github.com/LNP-BP/devcalls/commit/48b2a9bfea0cdc6b758f93973ea6cbd1d54f0174) <br> [Video](https://youtu.be/JmKNyOMv68I) <br> [Slides](https://github.com/LNP-BP/Presentations/blob/master/Presentation%20slides/RGB%20VM%20%26%20scripting.pdf)
 24 Mar | **NFT-related RGB Schemata & protocols presentation**: <br> 1. Implementation progress & updates. <br> 2. Moving from genesis-based information transmission to consignment-based. <br> 3. Subschemata: overview and usage in RGB20 use case. <br> 4. Anarchic DRM systems. <br> 5. How to sell usage rights without onchain transactions. <br> 6. Introduction of Data containers. <br> 7. Introduction to Bifrost. <br> 8. Virtualization of client-side validation.                                                                                                                   | [Audio](https://github.com/LNP-BP/devcalls/commit/6c115faa4126849793a718c9d3667bbb1696e304) <br> [Video](https://www.youtube.com/playlist?list=PLG6aOZYXJo-_-EjEflPgNJzZ8kyZI_FPq) <br> [Slides](https://github.com/LNP-BP/Presentations/blob/master/Presentation%20slides/NFT-related%20RGB%20Schemata%20%26%20protocols.%2024th%20March%202021.pdf)
 18 Mar | **Building RGB adoption** presentation: <br> - Intro. RGB vs Ethereum and 'Multi blockchain world' <br> - RGB mission & core drivers for its adoption <br> - LNP/BP Association tools <br> - Internet 2 architecture <br> - Bitcoin Pro, Citadel SDK, MyCitadel Node, MyCitadel box, MyCitadel cloud <br> - Introduction of 🔥 **[RGBex.io](https://rgbex.io/)** - the first RGB explorer for publishing and sharing information about your assets <br> - Dev vacancies & Fundraising info |[Audio](https://github.com/LNP-BP/devcalls/commit/4f3c7508e47dd753777517bc4576dff3cd884d1a) <br> [Video](https://www.youtube.com/playlist?list=PLG6aOZYXJo--Ll2CqfoPTS0Z70fHGVGHC) <br> [Slides](https://github.com/LNP-BP/FAQ/blob/master/Presentation%20slides/Building%20RGB%20ecosystem.pdf)
 10 Mar | Double consignments updates. <br> Disclosures https://github.com/rgb-org/rgb-core/pull/26. <br> Multiple asset transfers https://github.com/rgb-org/rgb-node/pull/148. <br> Revealed-merge procedure https://github.com/rgb-org/rgb-core/pull/23. <br> Command-line tools: PSBT, RGB, Invoice.                                                                                                           | [Audio](https://github.com/LNP-BP/devcalls/commit/9461b920001b7e07ea8c562f28815909fd75e892)
